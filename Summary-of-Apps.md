@@ -11,7 +11,10 @@
 * sizing nodes in plot is currently inactive
 * no plots in diagnostics tab
 
-**ergm-undir**
-* various undirected sample networks are available
+**ergm-common**
+* various sample networks are available
 * dynamically retrieves vertex attributes for plotting options
 * only allows numeric attributes as sizing option
+* future: node sizes will be scaled
+* future: [ergm common terms](http://statnet.csde.washington.edu/EpiModel/nme/2014/d2-ergmterms.html) will be available
+* future: will detect whether to show terms for directed/undirected network
