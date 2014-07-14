@@ -12,7 +12,7 @@
 * sizing nodes in plot is currently inactive
 * no plots in diagnostics tab
 
-**ergm-common**
+**ergm-common** (not yet operational)
 * various sample networks are available
 * navbar instead of tabs for cleaner, more open interface
 * dynamically retrieves vertex attributes for plotting options
