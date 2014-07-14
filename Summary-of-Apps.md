@@ -8,11 +8,13 @@
 * specifically for faux.mesa.high network
 * available ergm terms: `edges`, `gwesp`, `degree`, `nodematch`
 * uses dynamic UI to specify attributes of network and when options appear
+* only allows numeric attributes as sizing option
 * sizing nodes in plot is currently inactive
 * no plots in diagnostics tab
 
 **ergm-common**
 * various sample networks are available
+* navbar instead of tabs for cleaner, more open interface
 * dynamically retrieves vertex attributes for plotting options
 * only allows numeric attributes as sizing option
 * future: node sizes will be scaled
