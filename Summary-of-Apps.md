@@ -20,5 +20,6 @@
 * only allows numeric attributes as sizing option
 * node sizes are scaled
 * plot coordinates fixed
-* future: [ergm common terms](http://statnet.csde.washington.edu/EpiModel/nme/2014/d2-ergmterms.html) will be available
-* future: will detect whether to show terms for directed/undirected network
+* [ergm common terms](http://statnet.csde.washington.edu/EpiModel/nme/2014/d2-ergmterms.html) are available
+* can detect whether to show terms for directed/undirected network
+* future: conditional panels for each term that requires additional arguments
