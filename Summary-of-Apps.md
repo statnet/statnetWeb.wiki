@@ -21,6 +21,7 @@
 * node sizes are scaled
 * plot coordinates fixed
 * [ergm common terms](http://statnet.csde.washington.edu/EpiModel/nme/2014/d2-ergmterms.html) are available
-* can detect whether to show terms for directed or undirected network
-* future: will detect whether network is directed/bipartite/independent and show correct terms
-* future: conditional panels for each term that requires additional arguments
+* can detect which terms to show based on network attributes
+* terms have additional popup menus to select vertex attributes
+* 'calculation in progress' box pops up when page is busy
+* user can download any of plots
