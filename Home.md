@@ -4,7 +4,7 @@
 
 Using the [Shiny](http://shiny.rstudio.com/) framework from RStudio, we have built an application that runs in a web browser and gives the user access to powerful network visualization, analysis and modeling from the **ergm**, **network** and **sna** packages, without requiring software installation or knowledge of programming in R.  The workflow is represented by a series of tabs along the top of the screen.  Much of the functionality from the packages is available via drop-down menus, and there are context-specific _help_ buttons.
 
-![statnetWebExample](https://github.com/statnet/statnetWeb/tree/master/inst/pics/wikiExample.jpg)
+[[https://github.com/statnet/statnetWeb/tree/master/inst/pics/wikiExampleSmall.jpg|alt=statnetWebExample]]
 
 This GUI-based access to **statnet** is useful for teachers and students of introductory network analysis, for newcomers to exponential random graphs models, and for experienced network modelers who want quick, easy access to plots, tables and analysis results.
 
