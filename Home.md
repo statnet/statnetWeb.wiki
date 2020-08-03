@@ -1,3 +1,5 @@
+# About statnetWeb
+
 **statnetWeb** is the first graphical user interface for the **statnet** suite of **R** packages! 
 
 Using the [Shiny](http://shiny.rstudio.com/) framework from RStudio, we have built an application that runs in a web browser and gives the user access to powerful network visualization, analysis and modeling from the **ergm**, **network** and **sna** packages, without requiring software installation or knowledge of programming in R.  The workflow is represented by a series of tabs along the top of the screen.  Much of the functionality from the packages is available via drop-down menus, and there are context-specific _help_ buttons.
