@@ -22,30 +22,19 @@ With statnetWeb you can:
 
 ## Accessing statnetWeb
 
-There are two ways to interact with the application.  
+There are two ways to interact with the application (links are on the sidebar on the right).  
 
-1. On the [shinyapps.io server](https://statnet.shinyapps.io/statnetWeb).  This requires no local software installation, the app runs entirely in a browser window.
+1. Online, via the [shinyapps.io server](https://statnet.shinyapps.io/statnetWeb).  This requires no local software installation, the app runs entirely in a browser window.
 
-    * The **statnetWeb** application from shinyapps runs in your browser, so closing the browser window ends your session.  You cannot restart from where you left off.  But you can download plots and summaries you want to keep before exiting.  
+2. Locally from the R command line.  This requires local installation of **R**, **statnetWeb** and the packages it depends on.
 
-    * ''Note,'' your session will time-out after 15 minutes of inactivity.
-
-
-2. Locally from the R command line.  This requires local installation of **R**, **statnetWeb** and the packages it depends on.  You can cut and paste the following code to install and launch the app:
-
-```
-install.packages("statnetWeb") # automatically installs the dependencies
-library(statnetWeb)
-run_sw()
-```
-
-Here, too the application runs in a browser window when you launch, and closing the browser window ends the application (you will be returned to your R console).  There is no time limit, but once you close the browser window you can not return to your work.  If you want to preserve your output, you will need to save the plots and summaries before closing the window.
 
 ## Online tutorials
 
-We maintain a set of online tutorials from our workshops for all of the **statnet** packages, including **statnetWeb**, on our website [statnet.org](http://statnet.org/Workshops).   
-
 * [statnetWeb Tutorial](http://statnet.org/Workshops/statnetWeb.pdf)
+
+We maintain a set of online tutorials from our workshops for all of the **statnet** packages on our website [statnet.org](http://statnet.org/Workshops).  If you're new to network analysis, and to ERGMs, you may want to start by going over the tutorials there.  
+
 
 ## Keep in touch!
 
